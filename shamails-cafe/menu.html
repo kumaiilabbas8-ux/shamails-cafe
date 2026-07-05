@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Shamail's Cafe</title>
+  <meta name="description" content="Explore our menu of handcrafted coffee, teas, and fresh food at Shamail's Cafe.">
+  <meta property="og:title" content="Menu — Shamail's Cafe">
+  <meta property="og:description" content="Explore our menu of handcrafted coffee, teas, and fresh food.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Our Menu</h1>
+        <p>Handcrafted with love & the finest ingredients</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="menu-controls" data-animate="fade-up">
+          <div class="menu-search">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <input type="text" id="menuSearch" placeholder="Search menu..." aria-label="Search menu items">
+          </div>
+          <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Filter menu by category"></div>
+        </div>
+        <div id="menuContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

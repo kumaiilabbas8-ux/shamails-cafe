@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations — Shamail's Cafe</title>
+  <meta name="description" content="Book a table at Shamail's Cafe. Reserve your spot for coffee, pastries, and good company.">
+  <meta property="og:title" content="Reservations — Shamail's Cafe">
+  <meta property="og:description" content="Book a table at Shamail's Cafe.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Reserve a Table</h1>
+        <p>Save your spot — we'll have the coffee ready</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div style="max-width:650px;margin:0 auto;">
+          <form id="reservationForm" data-animate="fade-up" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" name="date" required>
+                <span class="error-text">Please select a date</span>
+              </div>
+              <div class="form-group">
+                <label for="resTime">Time</label>
+                <select id="resTime" name="time" required>
+                  <option value="">Select time...</option>
+                  <option value="8:00">8:00 AM</option>
+                  <option value="9:00">9:00 AM</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                  <option value="15:00">3:00 PM</option>
+                  <option value="16:00">4:00 PM</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                </select>
+                <span class="error-text">Please select a time</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Select...</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8+</option>
+                </select>
+                <span class="error-text">Please select number of guests</span>
+              </div>
+              <div class="form-group">
+                <label for="resName">Your Name</label>
+                <input type="text" id="resName" name="name" required placeholder="Full name">
+                <span class="error-text">Please enter your name</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resEmail">Email</label>
+              <input type="email" id="resEmail" name="email" required placeholder="your@email.com">
+              <span class="error-text">Please enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="resPhone">Phone</label>
+              <input type="tel" id="resPhone" name="phone" placeholder="(555) 123-4567">
+            </div>
+            <div class="form-group">
+              <label for="resNotes">Special Requests</label>
+              <textarea id="resNotes" name="notes" placeholder="Allergies, celebrations, seating preferences..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              <i class="fas fa-calendar-check"></i> Confirm Reservation
+            </button>
+          </form>
+
+          <div class="form-success" id="reservationSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Reservation Confirmed!</h3>
+            <p>We've received your booking request. You'll receive a confirmation email shortly. Can't wait to see you!</p>
+            <a href="index.html" class="btn btn-outline" style="margin-top:1rem;"><i class="fas fa-home"></i> Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

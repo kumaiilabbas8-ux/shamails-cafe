@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online — Shamail's Cafe</title>
+  <meta name="description" content="Order your favorites from Shamail's Cafe for pickup.">
+  <meta property="og:title" content="Order Online — Shamail's Cafe">
+  <meta property="og:description" content="Order your favorites from Shamail's Cafe for pickup.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Order Online</h1>
+        <p>Pick up your favorites — fast & easy</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="order-layout">
+          <div>
+            <div class="order-items-header">
+              <h2 class="section-title" style="font-size:1.5rem;text-align:left;margin-bottom:0;">Choose Items</h2>
+            </div>
+            <div id="orderItems"></div>
+
+            <div class="order-form-section" data-animate="fade-up" id="customerInfo">
+              <h3 style="margin-bottom:1rem;"><i class="fas fa-user" style="color:var(--accent);"></i> Your Info</h3>
+              <form id="orderForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="orderName">Name</label>
+                    <input type="text" id="orderName" name="name" required placeholder="Your name">
+                    <span class="error-text">Please enter your name</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="orderPhone">Phone</label>
+                    <input type="tel" id="orderPhone" name="phone" required placeholder="(555) 123-4567">
+                    <span class="error-text">Please enter your phone number</span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="orderEmail">Email</label>
+                  <input type="email" id="orderEmail" name="email" required placeholder="your@email.com">
+                  <span class="error-text">Please enter a valid email</span>
+                </div>
+                <div class="form-group">
+                  <label for="pickupTime">Pickup Time</label>
+                  <select id="pickupTime" name="pickup_time" required>
+                    <option value="">Select a time...</option>
+                    <option value="asap">As soon as possible</option>
+                    <option value="15min">In 15 minutes</option>
+                    <option value="30min">In 30 minutes</option>
+                    <option value="1hr">In 1 hour</option>
+                  </select>
+                  <span class="error-text">Please select a pickup time</span>
+                </div>
+                <div class="form-group">
+                  <label for="orderNotes">Special Instructions</label>
+                  <textarea id="orderNotes" name="notes" placeholder="Any allergies or preferences?" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                  <i class="fas fa-check"></i> Place Order
+                </button>
+              </form>
+
+              <div class="form-success" id="orderSuccess">
+                <i class="fas fa-check-circle"></i>
+                <h3>Order Placed!</h3>
+                <p>Your order has been received. We'll have it ready for pickup at your selected time. See you soon!</p>
+                <a href="menu.html" class="btn btn-outline" style="margin-top:1rem;"><i class="fas fa-arrow-left"></i> Back to Menu</a>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="order-cart" id="orderCart">
+              <h3><i class="fas fa-shopping-bag"></i> Your Cart <span id="cartCount" style="margin-left:auto;background:var(--accent);color:var(--primary-dark);font-size:0.8rem;padding:0.15rem 0.6rem;border-radius:50px;">0</span></h3>
+              <div id="cartItems"></div>
+              <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-mug-hot"></i>
+                <p>Your cart is empty</p>
+                <p style="font-size:0.85rem;">Click <strong>+</strong> on items above to add them.</p>
+              </div>
+              <div class="cart-total">
+                <span>Total</span>
+                <span class="total-price" id="cartTotal">$0.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="cart-mobile-btn" id="cartMobileBtn" aria-label="View cart">
+    <i class="fas fa-shopping-bag"></i>
+    <span class="cart-badge">0</span>
+  </button>
+
+  <div class="cart-sidebar-overlay" id="cartOverlay"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
